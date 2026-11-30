@@ -4,7 +4,9 @@
 
 雙螢幕白板課堂的產品與系統架構討論稿請見：[Socrates Voice AI｜雙螢幕互動白板課堂規劃書](./Socrates_Voice_AI_雙螢幕白板規劃書.md)。
 
-線上試用：[GitHub Pages](https://educatres.github.io/socratesvoice2/)。
+線上試用：[GitHub Pages](https://educatres.github.io/socratesvoice3/)。
+
+專案交接請參閱：[Socrates Voice AI 專案交接手冊](./HANDOFF.md)。
 
 ## 目前功能
 
